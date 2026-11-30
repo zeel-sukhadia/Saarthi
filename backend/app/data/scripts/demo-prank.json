@@ -1,0 +1,23 @@
+{
+  "call_id": "demo-prank",
+  "letter": "B",
+  "title": "Changing story",
+  "story": "The location keeps changing, there is laughter in the background, and the number has a prank history.",
+  "language": "hi-en",
+  "expected_flag": "VERIFY",
+  "caller_phone": "+919800000202",
+  "audio_events": [{ "t": 42, "type": "laughter", "note": "background whisper: \"bol na, bol na\"" }],
+  "drop_at": null,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye kya hua hai?" },
+    { "t": 4, "speaker": "caller", "text": "Haan accident ho gaya hai, jaldi ambulance bhejo" },
+    { "t": 12, "speaker": "caller", "text": "Sector 5 mein" },
+    { "t": 18, "speaker": "ero", "text": "Sector 5 mein kahan? Koi landmark?" },
+    { "t": 24, "speaker": "caller", "text": "Nahi nahi, station ke paas" },
+    { "t": 30, "speaker": "ero", "text": "Kitne log injured hain?" },
+    { "t": 35, "speaker": "caller", "text": "Pata nahi... mall ke paas hai actually" },
+    { "t": 45, "speaker": "ero", "text": "Aap abhi kahan hain? Ek jagah bataiye." },
+    { "t": 50, "speaker": "caller", "text": "Uh... woh..." }
+  ],
+  "end_at": 56
+}

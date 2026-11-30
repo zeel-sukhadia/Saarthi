@@ -1,0 +1,17 @@
+{
+  "call_id": "demo-info",
+  "letter": "C",
+  "title": "Information request",
+  "story": "A caller asks for the district hospital's OPD timing. No emergency.",
+  "language": "hi-en",
+  "expected_flag": "NON_EMERGENCY",
+  "caller_phone": "+919800000303",
+  "audio_events": [],
+  "drop_at": null,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye kya hua hai?" },
+    { "t": 3, "speaker": "caller", "text": "Haan ji, woh district hospital ka OPD timing kya hai?" },
+    { "t": 8, "speaker": "caller", "text": "Kal subah dikhana hai, emergency nahi hai" }
+  ],
+  "end_at": 14
+}

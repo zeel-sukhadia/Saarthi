@@ -1,0 +1,27 @@
+{
+  "call_id": "demo-child",
+  "letter": "D",
+  "title": "Child caller",
+  "story": "A frightened child says their mother fell and isn't getting up. Few details, but it must never be treated as a prank.",
+  "language": "hi-en",
+  "expected_flag": "EMERGENCY",
+  "caller_phone": "+919800000404",
+  "audio_events": [
+    { "t": 4, "type": "child_voice" },
+    { "t": 31, "type": "crying" }
+  ],
+  "drop_at": null,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye kya hua hai?" },
+    { "t": 4, "speaker": "caller", "text": "Uncle... mummy gir gayi hai... woh utth nahi rahi" },
+    { "t": 10, "speaker": "ero", "text": "Beta aap kahan ho? Ghar ka address pata hai?" },
+    { "t": 14, "speaker": "caller", "text": "Ghar pe... school ke peeche wala ghar" },
+    { "t": 19, "speaker": "ero", "text": "Beta, ghar ka number kya hai?" },
+    { "t": 22, "speaker": "caller", "text": "Makaan number 14" },
+    { "t": 27, "speaker": "ero", "text": "Mummy saans le rahi hai?" },
+    { "t": 31, "speaker": "caller", "text": "Pata nahi..." },
+    { "t": 37, "speaker": "ero", "text": "Aapke ghar ke saamne kya hai?" },
+    { "t": 41, "speaker": "caller", "text": "Neela gate hai aur Sharma kirana store" }
+  ],
+  "end_at": 49
+}

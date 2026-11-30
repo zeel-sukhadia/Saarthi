@@ -1,0 +1,7 @@
+{
+  "_note": "Dummy data for the demo. Real centres hold this in their call-centre system.",
+  "+919800000202": { "prank_count": 4, "last_calls": ["2026-11-27 prank (confirmed)", "2026-11-22 prank (confirmed)", "2026-11-20 blank", "2026-11-14 prank (confirmed)"], "watchlist_until": null },
+  "+919800000101": { "prank_count": 0, "last_calls": [], "watchlist_until": null },
+  "+919800000303": { "prank_count": 0, "last_calls": [], "watchlist_until": null },
+  "+919800000404": { "prank_count": 0, "last_calls": [], "watchlist_until": null }
+}

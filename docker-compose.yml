@@ -1,0 +1,19 @@
+# Start Saarthi with:   docker compose up --build
+# Then open:            http://localhost:3000
+#
+# No keys and no .env file are needed: the demo calls play without them.
+# If a .env file exists next to this file, Compose reads the keys from it for the live console.
+# Each variable below falls back to a safe default when it isn't set. There is deliberately no
+# `env_file:` line, because Compose refuses to start when that file is missing.
+
+services:
+  saarthi:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      VERIFY_THRESHOLD: ${VERIFY_THRESHOLD:-5}
+      GNANI_API_KEY: ${GNANI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-claude-opus-5-5}
+    restart: unless-stopped

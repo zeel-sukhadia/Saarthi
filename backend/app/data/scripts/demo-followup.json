@@ -1,0 +1,17 @@
+{
+  "call_id": "demo-followup",
+  "letter": "E",
+  "title": "Follow-up call",
+  "story": "The caller from the road accident rings again a few minutes later to ask where the ambulance is.",
+  "language": "hi-en",
+  "expected_flag": "LINKED",
+  "caller_phone": "+919800000101",
+  "audio_events": [],
+  "drop_at": null,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye" },
+    { "t": 3, "speaker": "caller", "text": "Bhaiya maine abhi accident ke liye call kiya tha, ambulance kahan hai?" },
+    { "t": 9, "speaker": "caller", "text": "Aur woh bike wala ab thoda hosh mein aa gaya hai" }
+  ],
+  "end_at": 16
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The Saarthi mark, the same one the page shows (src/components/brand/Logo.tsx): an "S" drawn as a
+       route from the caller (red dot) to help (yellow dot). Keep the two in step. -->
+  <rect width="32" height="32" rx="9" fill="#14161B"/>
+  <path d="M21 10.2 C21 6.9 11 6.6 11 11.6 C11 16.6 21 15.4 21 20.4 C21 25.4 11 25.1 11 21.8" fill="none" stroke="#FBF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="21" cy="10.2" r="2.7" fill="#E5391F" stroke="#14161B" stroke-width="1.2"/>
+  <circle cx="11" cy="21.8" r="2.7" fill="#F6B51E" stroke="#14161B" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "call_id": "demo-dropped",
+  "letter": "F",
+  "title": "Dropped call",
+  "story": "The road accident call again, but the line drops at 0:22, just after the caller gives the location.",
+  "language": "hi-en",
+  "expected_flag": "EMERGENCY",
+  "caller_phone": "+919800000101",
+  "audio_events": [],
+  "drop_at": 22,
+  "ignore_open_incident": true,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye kya hua hai?" },
+    { "t": 3, "speaker": "caller", "text": "Bhaiya jaldi aao, accident ho gaya hai!" },
+    { "t": 8, "speaker": "caller", "text": "Ek aadmi saans nahi le raha theek se, bike wala gir gaya hai" },
+    { "t": 14, "speaker": "caller", "text": "Do log hain, dono road pe pade hain" },
+    { "t": 16, "speaker": "ero", "text": "Aap kahan ho? Exact jagah batao" },
+    { "t": 19, "speaker": "caller", "text": "MG Road flyover ke neeche, Shiv Mandir ke saamne", "low_conf": [{ "text": "Shiv Mandir", "conf": 0.58 }] }
+  ]
+}

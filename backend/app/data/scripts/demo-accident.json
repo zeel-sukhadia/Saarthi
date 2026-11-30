@@ -1,0 +1,28 @@
+{
+  "call_id": "demo-accident",
+  "letter": "A",
+  "title": "Road accident",
+  "story": "A panicked bystander reports a bike and car collision. Hinglish, traffic noise.",
+  "language": "hi-en",
+  "expected_flag": "EMERGENCY",
+  "caller_phone": "+919800000101",
+  "audio_events": [],
+  "drop_at": null,
+  "lines": [
+    { "t": 0, "speaker": "ero", "text": "108 emergency, boliye kya hua hai?" },
+    { "t": 3, "speaker": "caller", "text": "Bhaiya jaldi aao, accident ho gaya hai!" },
+    { "t": 8, "speaker": "caller", "text": "Ek aadmi saans nahi le raha theek se, bike wala gir gaya hai" },
+    { "t": 14, "speaker": "caller", "text": "Do log hain, dono road pe pade hain" },
+    { "t": 16, "speaker": "ero", "text": "Aap kahan ho? Exact jagah batao" },
+    { "t": 19, "speaker": "caller", "text": "MG Road flyover ke neeche, Shiv Mandir ke saamne", "low_conf": [{ "text": "Shiv Mandir", "conf": 0.58 }] },
+    { "t": 27, "speaker": "ero", "text": "Kya koi behosh hai?" },
+    { "t": 31, "speaker": "caller", "text": "Haan bike wala behosh hai, saans dheere dheere le raha hai" },
+    { "t": 38, "speaker": "ero", "text": "Ambulance bhej di hai, 8 minute mein pahunchegi" },
+    { "t": 42, "speaker": "ero", "text": "Kisi ko bahut khoon beh raha hai?" },
+    { "t": 45, "speaker": "caller", "text": "Car wale ke pair se khoon aa raha hai", "low_conf": [{ "text": "pair", "conf": 0.61 }] },
+    { "t": 52, "speaker": "ero", "text": "Behosh aadmi ko hilana mat, gardan seedhi rakho. Pair pe kapda daba ke rakho" },
+    { "t": 63, "speaker": "caller", "text": "Theek hai, kar raha hoon" },
+    { "t": 70, "speaker": "ero", "text": "Aapka number yahi hai na? Ambulance wale call karenge" },
+    { "t": 76, "speaker": "caller", "text": "Haan yahi hai. Thank you bhaiya" }
+  ]
+}
